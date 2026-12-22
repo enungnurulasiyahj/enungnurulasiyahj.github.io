@@ -1,0 +1,7 @@
+step,removed,remaining
+Data asli UCI,0,541909
+Hapus duplikasi identik (seluruh kolom),5268,536641
+Pilih 12 bulan penuh,25246,511395
+Keluarkan invoice pembatalan (C),8892,502503
+Syarat kuantitas dan harga positif,2458,500045
+Pilih kode barang 5 digit (+ sufiks huruf),2293,497752

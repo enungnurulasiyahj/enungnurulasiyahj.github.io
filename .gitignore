@@ -1,0 +1,5 @@
+data/raw/
+02_sql/retail.sqlite
+__pycache__/
+*.pyc
+.env

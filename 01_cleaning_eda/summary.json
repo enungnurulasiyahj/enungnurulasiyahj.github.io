@@ -1,0 +1,307 @@
+{
+  "raw_rows": 541909,
+  "clean_rows": 497752,
+  "removed": 44157,
+  "gross_gbp": 9632333.24,
+  "orders": 18957,
+  "units": 5248634,
+  "aov": 508.11485150604,
+  "products": 3789,
+  "countries": 38,
+  "missing_customer_raw": 135080,
+  "missing_desc_raw": 1454,
+  "missing_customer_kept": 123566,
+  "month": [
+    {
+      "Month": "2010-12",
+      "sales": 775572.23,
+      "orders": 1550,
+      "units": 357523
+    },
+    {
+      "Month": "2011-01",
+      "sales": 670361.99,
+      "orders": 1081,
+      "units": 386736
+    },
+    {
+      "Month": "2011-02",
+      "sales": 507783.42,
+      "orders": 1093,
+      "units": 282622
+    },
+    {
+      "Month": "2011-03",
+      "sales": 689708.49,
+      "orders": 1440,
+      "units": 376144
+    },
+    {
+      "Month": "2011-04",
+      "sales": 515354.78,
+      "orders": 1235,
+      "units": 307647
+    },
+    {
+      "Month": "2011-05",
+      "sales": 739914.35,
+      "orders": 1668,
+      "units": 394641
+    },
+    {
+      "Month": "2011-06",
+      "sales": 737558.98,
+      "orders": 1525,
+      "units": 388124
+    },
+    {
+      "Month": "2011-07",
+      "sales": 688144.79,
+      "orders": 1452,
+      "units": 399263
+    },
+    {
+      "Month": "2011-08",
+      "sales": 724196.76,
+      "orders": 1339,
+      "units": 420689
+    },
+    {
+      "Month": "2011-09",
+      "sales": 1028313.8,
+      "orders": 1818,
+      "units": 568698
+    },
+    {
+      "Month": "2011-10",
+      "sales": 1103310.96,
+      "orders": 2005,
+      "units": 619596
+    },
+    {
+      "Month": "2011-11",
+      "sales": 1452112.69,
+      "orders": 2751,
+      "units": 746951
+    }
+  ],
+  "country": [
+    {
+      "Country": "United Kingdom",
+      "sales": 8152768.18,
+      "orders": 17157,
+      "units": 4353216
+    },
+    {
+      "Country": "Netherlands",
+      "sales": 272161.32,
+      "orders": 90,
+      "units": 192300
+    },
+    {
+      "Country": "EIRE",
+      "sales": 263709.97,
+      "orders": 272,
+      "units": 142778
+    },
+    {
+      "Country": "Germany",
+      "sales": 198356.98,
+      "orders": 426,
+      "units": 114067
+    },
+    {
+      "Country": "France",
+      "sales": 177954.08,
+      "orders": 365,
+      "units": 107487
+    },
+    {
+      "Country": "Australia",
+      "sales": 138103.81,
+      "orders": 56,
+      "units": 83890
+    },
+    {
+      "Country": "Spain",
+      "sales": 55418.35,
+      "orders": 86,
+      "units": 27451
+    },
+    {
+      "Country": "Switzerland",
+      "sales": 53065.6,
+      "orders": 50,
+      "units": 30515
+    }
+  ],
+  "product_sales": [
+    {
+      "StockCode": "22423",
+      "Product": "REGENCY CAKESTAND 3 TIER",
+      "sales": 168162.41999999998,
+      "units": 13402
+    },
+    {
+      "StockCode": "85123A",
+      "Product": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "sales": 104029.7,
+      "units": 37094
+    },
+    {
+      "StockCode": "47566",
+      "Product": "PARTY BUNTING",
+      "sales": 98526.75,
+      "units": 18147
+    },
+    {
+      "StockCode": "85099B",
+      "Product": "JUMBO BAG RED RETROSPOT",
+      "sales": 91932.91,
+      "units": 47266
+    },
+    {
+      "StockCode": "23166",
+      "Product": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "sales": 81448.21,
+      "units": 77826
+    },
+    {
+      "StockCode": "22086",
+      "Product": "PAPER CHAIN KIT 50'S CHRISTMAS",
+      "sales": 58007.83,
+      "units": 17241
+    },
+    {
+      "StockCode": "23084",
+      "Product": "RABBIT NIGHT LIGHT",
+      "sales": 57241.57,
+      "units": 26435
+    },
+    {
+      "StockCode": "84879",
+      "Product": "ASSORTED COLOUR BIRD ORNAMENT",
+      "sales": 56764.88,
+      "units": 35032
+    }
+  ],
+  "product_units": [
+    {
+      "StockCode": "23166",
+      "Product": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "sales": 81448.21,
+      "units": 77826
+    },
+    {
+      "StockCode": "84077",
+      "Product": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+      "sales": 13434.839999999998,
+      "units": 53584
+    },
+    {
+      "StockCode": "22197",
+      "Product": "POPCORN HOLDER",
+      "sales": 45910.67,
+      "units": 50681
+    },
+    {
+      "StockCode": "85099B",
+      "Product": "JUMBO BAG RED RETROSPOT",
+      "sales": 91932.91,
+      "units": 47266
+    },
+    {
+      "StockCode": "85123A",
+      "Product": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "sales": 104029.7,
+      "units": 37094
+    },
+    {
+      "StockCode": "21212",
+      "Product": "PACK OF 72 RETROSPOT CAKE CASES",
+      "sales": 20739.58,
+      "units": 35937
+    },
+    {
+      "StockCode": "84879",
+      "Product": "ASSORTED COLOUR BIRD ORNAMENT",
+      "sales": 56764.88,
+      "units": 35032
+    },
+    {
+      "StockCode": "23084",
+      "Product": "RABBIT NIGHT LIGHT",
+      "sales": 57241.57,
+      "units": 26435
+    }
+  ],
+  "weekday": [
+    {
+      "Day": "Monday",
+      "sales": 1602753.18,
+      "orders": 2950.0
+    },
+    {
+      "Day": "Tuesday",
+      "sales": 2029659.75,
+      "orders": 3395.0
+    },
+    {
+      "Day": "Wednesday",
+      "sales": 1709437.21,
+      "orders": 3562.0
+    },
+    {
+      "Day": "Thursday",
+      "sales": 2003393.33,
+      "orders": 3968.0
+    },
+    {
+      "Day": "Friday",
+      "sales": 1513021.74,
+      "orders": 2945.0
+    },
+    {
+      "Day": "Saturday",
+      "sales": 0.0,
+      "orders": 0.0
+    },
+    {
+      "Day": "Sunday",
+      "sales": 774068.03,
+      "orders": 2137.0
+    }
+  ],
+  "audit": [
+    {
+      "step": "Data asli UCI",
+      "removed": 0,
+      "remaining": 541909
+    },
+    {
+      "step": "Hapus duplikasi identik (seluruh kolom)",
+      "removed": 5268,
+      "remaining": 536641
+    },
+    {
+      "step": "Pilih 12 bulan penuh",
+      "removed": 25246,
+      "remaining": 511395
+    },
+    {
+      "step": "Keluarkan invoice pembatalan (C)",
+      "removed": 8892,
+      "remaining": 502503
+    },
+    {
+      "step": "Syarat kuantitas dan harga positif",
+      "removed": 2458,
+      "remaining": 500045
+    },
+    {
+      "step": "Pilih kode barang 5 digit (+ sufiks huruf)",
+      "removed": 2293,
+      "remaining": 497752
+    }
+  ]
+}
